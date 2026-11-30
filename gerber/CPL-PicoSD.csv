@@ -1,0 +1,5 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+C1,100nF,C_0603_1608Metric,101.75,-99.8,180.0,bottom
+C2,10uF,C_0805_2012Metric,97.5,-99.8,180.0,bottom
+J1,DM3AT-SF-PEJM5,microSD_HC_Hirose_DM3AT-SF-PEJM5,102.25,-89.7,180.0,bottom
+R1,10k,R_0805_2012Metric,107.0,-99.8,180.0,bottom

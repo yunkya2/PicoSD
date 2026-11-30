@@ -1,0 +1,5 @@
+Comment,Designator,Footprint,LCSC,Quantity
+DM3AT-SF-PEJM5,J1,microSD_HC_Hirose_DM3AT-SF-PEJM5,,1
+10k,R1,R_0805_2012Metric,,1
+100nF,C1,C_0603_1608Metric,,1
+10uF,C2,C_0805_2012Metric,,1
